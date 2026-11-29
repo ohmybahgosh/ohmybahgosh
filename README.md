@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://ohmybahgosh.dev"><img src="https://raw.githubusercontent.com/ohmybahgosh/ohmybahgosh.dev/main/docs/banner.svg" width="100%" alt="ohmybahgosh.dev: open-source things I build and share, now focused on LG webOS homebrew: TiviBro, LG-USB-2-ETH0, Entware, SSH Doctor, FW Block, Luna Atlas and pipseek"></a>
+<a href="https://ohmybahgosh.dev"><img src="https://raw.githubusercontent.com/ohmybahgosh/ohmybahgosh.dev/main/docs/banner.svg" width="100%" alt="ohmybahgosh.dev: open-source things I build and share, now focused on LG webOS homebrew: TiviBro, USB Audio, LG-USB-2-ETH0, Entware, SSH Doctor, FW Block, Luna Atlas and pipseek"></a>
 
 [![ohmybahgosh.dev](https://img.shields.io/badge/ohmybahgosh.dev-visit-33e1ff?style=flat-square&labelColor=0a0e1a)](https://ohmybahgosh.dev)
 [![About](https://img.shields.io/badge/whoami-about-8b5cff?style=flat-square&labelColor=0a0e1a)](https://ohmybahgosh.dev/about/)
@@ -19,16 +19,16 @@ By day I'm a data engineer, and the Swiss Army knife of the team.  On any given 
 
 Off the clock I'm into penetration testing and network security: finding the weak spot before someone else does.  I also automate anything that holds still long enough.
 
-That's how my TV ended up running a homebrew IPTV player I wrote because the one I wanted didn't exist on webOS.  Its Ethernet port is a USB adapter pretending to be the built-in one.  It has a full Linux toolbox installed, and a remote dedicated server keeps the media flowing.  All three of those are now apps anyone can install from the Homebrew Channel, along with a fourth for when SSH on the TV breaks, and a fifth that keeps LG's firmware updates from taking root away.  And when I wanted to know what else the TV could do, I mapped every `luna-send` command it answers to.
+That's how my TV ended up running a homebrew IPTV player I wrote because the one I wanted didn't exist on webOS.  Its Ethernet port is a USB adapter pretending to be the built-in one.  It has a full Linux toolbox installed, and a remote dedicated server keeps the media flowing.  All three of those are now apps anyone can install from the Homebrew Channel, along with a fourth for when SSH on the TV breaks, a fifth that keeps LG's firmware updates from taking root away, and a sixth that turns on the USB headphone and speaker output LG hid on almost every TV.  And when I wanted to know what else the TV could do, I mapped every `luna-send` command it answers to.
 
 ## Current focus: LG webOS homebrew
 
 ```console
 $ ls projects/
-tivibro/  usb-2-eth0/  entware/  ssh-doctor/  luna-atlas/  pipseek/
+tivibro/  usb-audio/  usb-2-eth0/  entware/  ssh-doctor/  luna-atlas/  pipseek/
 ```
 
-Four apps for LG TVs, each built to solve a problem I had, plus Luna Atlas, a map of everything the TV's system services answer to.  The apps install from the Homebrew Channel and run with the remote, work over SSH too, are tried on a real TV before every release, and remove cleanly.
+Six apps for LG TVs, each built to solve a problem I had, plus Luna Atlas, a map of everything the TV's system services answer to.  The apps install from the Homebrew Channel and run with the remote, work over SSH too, are tried on a real TV before every release, and remove cleanly.
 
 ### <img src="assets/tivibro-icon.png" width="28" align="top" alt=""> [TiviBro](https://ohmybahgosh.dev/tivibro/)
 
@@ -44,6 +44,21 @@ Free here, paid elsewhere: a **DVR** to a USB drive or your PC or NAS, **pause a
 [![Stars](https://ohmybahgosh.dev/badges/tivibro-stars.svg)](https://github.com/ohmybahgosh/TiviBro)
 
 [Page](https://ohmybahgosh.dev/tivibro/) · [Repo](https://github.com/ohmybahgosh/TiviBro) · [tivibro.app](https://tivibro.app/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=profile)
+
+<br>
+
+### <img src="https://raw.githubusercontent.com/ohmybahgosh/ohmybahgosh.dev/main/assets/img/usb-audio-icon.webp" width="28" align="top" alt=""> [USB Audio](https://ohmybahgosh.dev/usb-audio/)
+
+<a href="https://ohmybahgosh.dev/usb-audio/"><img src="assets/usb-audio.webp" width="100%" alt="USB Audio on a TV: Sound goes to USB, Sound Out is USB Device, a USB headset at 48 kHz stereo, with the USB sound switch on"></a>
+
+LG built a full USB headphone, speaker and DAC output into webOS, then turned it on for one TV: the 42" OLED Flex.  USB Audio turns it on for the rest.  Plug in a USB headset, speaker or DAC and it's **USB Device** in LG's own Sound Out menu, with automatic switching, the remote's volume and lip sync, from every app and input.
+
+**Not a copy of the sound.**  Other good webOS projects copy the TV's audio as it plays and send it to a USB DAC or over Wi-Fi, and they're the pick if you want the TV speakers and a DAC together.  USB Audio doesn't copy anything: the TV sends its own sound to USB, the way LG built it.
+
+[![Release](https://img.shields.io/github/v/release/ohmybahgosh/WEBOS-USB-AUDIO?style=flat-square&labelColor=0a0e1a&color=a78bfa&label=release)](https://github.com/ohmybahgosh/WEBOS-USB-AUDIO/releases)
+[![Stars](https://img.shields.io/github/stars/ohmybahgosh/WEBOS-USB-AUDIO?style=flat-square&labelColor=0a0e1a&color=a78bfa)](https://github.com/ohmybahgosh/WEBOS-USB-AUDIO)
+
+[Page](https://ohmybahgosh.dev/usb-audio/) · [Repo](https://github.com/ohmybahgosh/WEBOS-USB-AUDIO)
 
 <br>
 
@@ -112,7 +127,7 @@ Every LG webOS `luna-send` command in one searchable place: 8,125 methods across
 [Page](https://ohmybahgosh.dev/luna-atlas/) · [Repo](https://github.com/ohmybahgosh/WEBOS-LUNA-SEND-ATLAS)
 
 
-**Get all five apps at once:** on a rooted LG TV, open the Homebrew Channel, go to Settings, choose **Add repository** and enter `https://ohmybahgosh.dev/repo`.  New releases show up there as updates.
+**Get all six apps at once:** on a rooted LG TV, open the Homebrew Channel, go to Settings, choose **Add repository** and enter `https://ohmybahgosh.dev/repo`.  New releases show up there as updates.
 
 ## Beyond the TV
 
