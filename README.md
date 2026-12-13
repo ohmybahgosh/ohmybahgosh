@@ -34,11 +34,11 @@ Six apps for LG TVs, each built to solve a problem I had, plus Luna Atlas, a map
 
 <a href="https://ohmybahgosh.dev/tivibro/"><img src="assets/tivibro.webp" width="100%" alt="The TiviBro guide on a TV: browsing channels, previewing one in the window, then going fullscreen"></a>
 
-**New: now on Android TV, Google TV and Fire TV too** (alpha 278: `tivibro.app/tv` in Downloader).  The IPTV player LG TVs never got.  Free and TiviMate-style for webOS 4 to 26 and Android TV boxes: guide-first, catch-up, movies and shows, sports and PPV, a web editor for your phone and an Android remote.  Bring your own Xtream Codes, M3U or Stalker portal.
+**New in alpha 313: a live football field.**  During an NFL or college football game TiviBro draws the field in 3D with the ball, the line to gain and who has it, timed to your stream so it never spoils a play.  **Also new: now on Android TV, Google TV and Fire TV too** (alpha 278: `tivibro.app/tv` in Downloader).  The IPTV player LG TVs never got.  Free and TiviMate-style for webOS 4 to 26 and Android TV boxes: guide-first, catch-up, movies and shows, sports and PPV, a web editor for your phone and an Android remote.  Bring your own Xtream Codes, M3U or Stalker portal.
 
 Free here, paid elsewhere: a **DVR** to a USB drive or your PC or NAS, **pause and rewind** any live channel, **Multiview**, **Skip intro and credits** (Plex Pass elsewhere), multiple playlists, reminders and locked backups (TiviMate Premium elsewhere), and movie and show details with **no token needed**.
 
-🇺🇸 🇩🇪 🇪🇸 🇫🇷 🇮🇹 🇳🇱 🇵🇱 🇧🇷 🇷🇺 🇹🇷 In ten languages, on the TV, the phone app and the web editor.
+🇺🇸 🇩🇪 🇪🇸 🇫🇷 🇮🇹 🇳🇱 🇵🇱 🇧🇷 🇷🇺 🇹🇷 🇺🇦 🇭🇷 🇮🇳 🇸🇦 In fourteen languages, on the TV, the phone app and the web editor.
 
 [![Release](https://ohmybahgosh.dev/badges/tivibro-release.svg)](https://github.com/ohmybahgosh/TiviBro/releases)
 [![Stars](https://ohmybahgosh.dev/badges/tivibro-stars.svg)](https://github.com/ohmybahgosh/TiviBro)
